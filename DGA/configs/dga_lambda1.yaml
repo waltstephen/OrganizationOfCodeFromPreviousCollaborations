@@ -1,0 +1,14 @@
+# DGA with a stronger masked-KL trust region: identical to configs/dga.yaml except kl_lambda 0.04 -> 1.0.
+# Ablation: with the weaker 0.04 region the policy can drift from the reference over long runs (rising KL,
+# completions hitting the 256-token limit, falling rollout accuracy); the stronger region keeps training stable.
+method: dga
+output_dir: runs/dga_lambda1
+energy_source: model
+kl_lambda: 1.0
+bt_beta: 1.0
+alpha: 1.0
+clip_gamma: 2.0
+ess_min_frac: 0.3
+energy_steps: 4
+energy_lr: 2.0e-5
+energy_head_lr: 1.0e-3

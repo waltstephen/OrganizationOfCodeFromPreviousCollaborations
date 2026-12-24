@@ -1,0 +1,5 @@
+method: diffu_grpo
+output_dir: runs/diffu_grpo
+beta: 0.04                 # KL coefficient (d1)
+epsilon: 0.5               # PPO ratio clip (d1)
+p_mask_prompt: 0.15        # prompt masking prob for the one-step log-prob estimate (d1)

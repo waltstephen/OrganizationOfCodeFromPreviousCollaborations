@@ -1,0 +1,8 @@
+torch==2.6.0
+transformers==4.49.0
+accelerate==1.4.0
+peft==0.15.1
+datasets==3.3.2
+numpy
+pyyaml
+hf_transfer

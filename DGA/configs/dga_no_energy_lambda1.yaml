@@ -1,0 +1,9 @@
+# Ablation without the energy model for the configs/dga_lambda1.yaml setting: SNIS weights from the raw
+# group-normalised reward instead of the learned energy; everything else identical.
+method: dga
+output_dir: runs/dga_no_energy_lambda1
+energy_source: reward
+kl_lambda: 1.0
+alpha: 1.0
+clip_gamma: 2.0
+ess_min_frac: 0.3

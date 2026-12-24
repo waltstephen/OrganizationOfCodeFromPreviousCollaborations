@@ -1,0 +1,11 @@
+method: dga
+output_dir: runs/dga
+energy_source: model      # learned energy E_phi (full DGA)
+kl_lambda: 0.04            # lambda, masked-KL trust region
+bt_beta: 1.0               # beta, Bradley-Terry scale
+alpha: 1.0                 # initial SNIS temperature
+clip_gamma: 2.0            # gamma, weight clipping at gamma/K
+ess_min_frac: 0.3          # alpha is doubled while ESS < 0.3 K ("too peaked")
+energy_steps: 4            # phi updates per round
+energy_lr: 2.0e-5          # energy LoRA adapter
+energy_head_lr: 1.0e-3     # energy projection head

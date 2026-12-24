@@ -1,0 +1,18 @@
+# Shared settings (equal rollout budget for both methods).
+seed: 42
+num_rounds: 1667           # rollout rounds; 1667 x 2 prompts x 6 samples = 20,004 rollouts per method (~20k, the paper's budget)
+prompts_per_round: 2
+num_generations: 6         # K (d1 num_generations)
+gen_length: 256            # d1 evaluation protocol
+diffusion_steps: 128
+block_length: 32
+temperature: 0.9           # d1 rollout temperature
+num_iterations: 12         # mu: inner updates per rollout batch (d1 run.sh NUM_ITER=12)
+lr: 3.0e-6                 # d1 train.yaml
+adam_betas: [0.9, 0.99]
+weight_decay: 0.1
+max_grad_norm: 0.2
+lora_r: 128
+lora_alpha: 64
+lora_dropout: 0.05
+save_every: 10
